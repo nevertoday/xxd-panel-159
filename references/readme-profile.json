@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 159｜Post-digital Bitmap Typography: rebuilds the most recognisable subject of a photo as a post-digital experimental typography poster — the image is made of characters, symbols, dot-matrix, halftone dots and low-resolution raster cells, dense in the shadows and sparse in the highlights, with a bitmap or pixel experimental title that interlocks and overlaps with the image. Black, white and grey plus 1–3 accent colours from the photo, a light scanned or compressed lo-fi texture without heavy glitch, and a small subject in very large whitespace. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-159 or asks for ASCII art, typographic halftone, dithered bitmap or experimental type poster from a photo.",
-  "short_description": "字符网点实验志：用字符、点阵和网点把照片主体重新拼出来，配一个咬合图像的位图标题",
+  "short_description": "符号拼的剪影·位图栅格化·老式传真纸：用字符、点阵和网点把照片主体重新拼出来，配一个咬合图像的位图标题",
   "zh-CN": {
-    "name": "字符网点实验志",
+    "name": "符号拼的剪影·位图栅格化·老式传真纸",
+    "old_name": "字符网点实验志",
+    "open": "针式打印机咔嗒咔嗒走过白纸。轮廓和明暗，靠字符和方点一格格敲了出来。",
+    "points": [
+      {
+        "title": "便利店印成热敏小票",
+        "text": "「blue hour」印在左上角，富士山那张把亮橱窗大半留白。雪山顶是疏蓝点，便利店的招牌带是深蓝密点。山和店面拉开远近，整幅夜景像收银机吐出的小票。",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "天鹅停着，水波还在荡",
+        "text": "逆光的天鹅浮在几道橘黄横条上方。它身上是密实黑方点，身下反光拆成了细横线和散点。天鹅明明停在原地，顺着拉开的横线，水面却还在荡着波纹。",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "别写「像素马赛克」或「故障风」，那样容易糊满彩块。换成「字符半调网点」，暗处把字符和方点排紧，亮处空着。最后借原图一两种颜色点一下。",
+    "trick_prompt": "白底低分辨率海报，主体用字符和方点疏密分出明暗，暗处密集、亮处留白，配点阵大标题，借原图一两种颜色点缀。",
+    "when": "带一抹亮色、主体好认的照片适合用：逆光的天鹅，或满筐向日葵。",
     "tagline": "用字符、点阵和网点重新拼出照片主角，再配一个和图像咬在一起的位图标题。",
     "look": "照片里最好认的主体由字符、符号、点阵、网点和低分辨率栅格小格组成：暗处字符密，亮处稀疏留白，远看是一个干净有力的形象，近看才发现全是字和点。画面有一个醒目的位图或点阵实验标题，和图像互相穿插、错位、重叠，旁边只配极少的编号或注记。颜色以黑白灰为底，从照片里挑 1–3 个颜色点在标题或网点层上，允许一点扫描和压缩的数字质感。主体小，留白多。",
     "traits": [
