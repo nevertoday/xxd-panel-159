@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 159｜Post-digital Bitmap Typography
+# XXD Panel 159｜Symbol-Built Silhouette · Bitmap Rasterisation · Old Fax Paper
 
 **Rebuilds the star of your photo from characters, dot matrix and halftone, with a bitmap title woven into it.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+A dot-matrix printer chatters as it prints on white paper. Characters and square dots tap out the outlines and shadows, one cell at a time.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-09.png" alt="A convenience store printed like a receipt"><br><strong>A convenience store printed like a receipt</strong><br>“blue hour” sits in the upper left of the Mount Fuji image, with most of the bright shop windows left blank. Sparse blue dots mark the snowy peak; dense, deep-blue dots form the shop's sign band. The mountain and storefront sit at different depths, and the whole night scene looks like a receipt from a till.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-10.png" alt="The swan is still; the water keeps moving"><br><strong>The swan is still; the water keeps moving</strong><br>In the backlit swan image, the swan floats above a few orange-yellow horizontal bars. Dense black square dots fill its body, while the reflection below breaks into fine horizontal lines and scattered dots. The swan stays put, but those stretched lines keep the water rippling.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Skip “pixel mosaic” and “glitch effect”; they can muddy the image with colour blocks. Try “typographic halftone” instead: pack characters and square dots tightly into the dark areas, and leave the bright areas open. Finish with a touch of one or two colours from the original image.
+
+Copy this line:
+
+> Low-resolution poster on a white background. Use characters and square dots, spaced to create light and shade in the subject: dense in dark areas, open in bright areas. Add a large dot-matrix title and accents in one or two colours from the original image.
+
+**When to use it:** This works well with a clearly recognisable subject and a touch of bright colour, such as a backlit swan or a basket full of sunflowers.
+
+**Formerly:** Post-digital Bitmap Typography<br>**Keywords:** Image from characters · Dithered halftone · Bitmap title · Mono plus accents · Small subject, wide space
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 159 prompt.
 
-- **What it looks like:** The most recognisable subject is assembled from characters, symbols, dot matrix, halftone dots and low-resolution raster cells: dense type in the shadows, sparse marks and white space in the highlights, so from a distance you see one clean, strong shape and up close you find it is all letters and dots. A bold bitmap or dot-matrix experimental title threads through, shifts against and overlaps the image, with only a few small numbers or notes beside it. The base is black, white and grey, with one to three colours from the photo on the title or a dot layer, and a light scanned, compressed digital texture. The subject is small and the white space is large.
-- **Keywords:** Image from characters · Dithered halftone · Bitmap title · Mono plus accents · Small subject, wide space
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

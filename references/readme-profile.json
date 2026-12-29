@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 159｜Post-digital Bitmap Typography: rebuilds the most recognisable subject of a photo as a post-digital experimental typography poster — the image is made of characters, symbols, dot-matrix, halftone dots and low-resolution raster cells, dense in the shadows and sparse in the highlights, with a bitmap or pixel experimental title that interlocks and overlaps with the image. Black, white and grey plus 1–3 accent colours from the photo, a light scanned or compressed lo-fi texture without heavy glitch, and a small subject in very large whitespace. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-159 or asks for ASCII art, typographic halftone, dithered bitmap or experimental type poster from a photo.",
+  "skill_description": "XXD Panel 159｜Symbol-Built Silhouette · Bitmap Rasterisation · Old Fax Paper: rebuilds the most recognisable subject of a photo as a post-digital experimental typography poster — the image is made of characters, symbols, dot-matrix, halftone dots and low-resolution raster cells, dense in the shadows and sparse in the highlights, with a bitmap or pixel experimental title that interlocks and overlaps with the image. Black, white and grey plus 1–3 accent colours from the photo, a light scanned or compressed lo-fi texture without heavy glitch, and a small subject in very large whitespace. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-159 or asks for ASCII art, typographic halftone, dithered bitmap or experimental type poster from a photo. Formerly Post-digital Bitmap Typography.",
   "short_description": "符号拼的剪影·位图栅格化·老式传真纸：用字符、点阵和网点把照片主体重新拼出来，配一个咬合图像的位图标题",
   "zh-CN": {
     "name": "符号拼的剪影·位图栅格化·老式传真纸",
@@ -41,7 +41,24 @@
     ]
   },
   "en": {
-    "name": "Post-digital Bitmap Typography",
+    "name": "Symbol-Built Silhouette · Bitmap Rasterisation · Old Fax Paper",
+    "old_name": "Post-digital Bitmap Typography",
+    "open": "A dot-matrix printer chatters as it prints on white paper. Characters and square dots tap out the outlines and shadows, one cell at a time.",
+    "points": [
+      {
+        "title": "A convenience store printed like a receipt",
+        "text": "“blue hour” sits in the upper left of the Mount Fuji image, with most of the bright shop windows left blank. Sparse blue dots mark the snowy peak; dense, deep-blue dots form the shop's sign band. The mountain and storefront sit at different depths, and the whole night scene looks like a receipt from a till.",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "The swan is still; the water keeps moving",
+        "text": "In the backlit swan image, the swan floats above a few orange-yellow horizontal bars. Dense black square dots fill its body, while the reflection below breaks into fine horizontal lines and scattered dots. The swan stays put, but those stretched lines keep the water rippling.",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "Skip “pixel mosaic” and “glitch effect”; they can muddy the image with colour blocks. Try “typographic halftone” instead: pack characters and square dots tightly into the dark areas, and leave the bright areas open. Finish with a touch of one or two colours from the original image.",
+    "trick_prompt": "Low-resolution poster on a white background. Use characters and square dots, spaced to create light and shade in the subject: dense in dark areas, open in bright areas. Add a large dot-matrix title and accents in one or two colours from the original image.",
+    "when": "This works well with a clearly recognisable subject and a touch of bright colour, such as a backlit swan or a basket full of sunflowers.",
     "tagline": "Rebuilds the star of your photo from characters, dot matrix and halftone, with a bitmap title woven into it.",
     "look": "The most recognisable subject is assembled from characters, symbols, dot matrix, halftone dots and low-resolution raster cells: dense type in the shadows, sparse marks and white space in the highlights, so from a distance you see one clean, strong shape and up close you find it is all letters and dots. A bold bitmap or dot-matrix experimental title threads through, shifts against and overlaps the image, with only a few small numbers or notes beside it. The base is black, white and grey, with one to three colours from the photo on the title or a dot layer, and a light scanned, compressed digital texture. The subject is small and the white space is large.",
     "traits": [
@@ -63,15 +80,32 @@
     ]
   },
   "ja": {
-    "name": "文字網点の実験ポスター",
-    "tagline": "文字、ドット、網点で写真の主役を組み直し、絵と噛み合うビットマップのタイトルを添えます。",
+    "name": "文字とドットの影絵・ビットマップ化・昔のファクス用紙",
+    "old_name": "文字網点の実験ポスター",
+    "open": "ドットプリンターがカタカタと音を立てながら、白い紙に印字していきます。輪郭も明暗も、文字と四角いドットを並べて描き出します。",
+    "points": [
+      {
+        "title": "コンビニがレシートに",
+        "text": "「blue hour」の文字が左上にあります。富士山の写真をもとにしたポスターでは、明るい店の窓を大きく白く残しています。雪山の頂上はまばらな青いドット、コンビニの看板の帯は濃い青の密なドットです。山と店の遠近感が生まれ、夜景全体がレジから出てきたレシートのように見えます。",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "白鳥は止まり、水面は揺れる",
+        "text": "逆光の白鳥が、橙色の横線の上に浮かんでいます。体は密な黒い四角いドットで表し、下の反射は細い横線と散ったドットに分けています。白鳥はその場にとどまっているのに、横線がすっと伸びることで、水面には波紋がまだ広がっているように見えます。",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "「ピクセルモザイク」や「グリッチ風」と書くと、色のブロックで画面が埋まりやすくなります。「文字のハーフトーンドット」にして、暗いところは文字と四角いドットを密に並べ、明るいところは余白を残します。最後に、元の画像から1、2色を借りてアクセントを加えます。",
+    "trick_prompt": "白地の低解像度ポスター。文字と四角いドットの密度で明暗を表し、暗いところは密に、明るいところは余白を残す。ドットマトリクスの大きなタイトルを添え、元画像から1、2色を借りてアクセントにする。",
+    "when": "明るい色がひと差しあり、主役が見分けやすい写真に向いています。逆光の白鳥や、かごいっぱいのひまわりなどです。",
+    "tagline": "文字やドットマトリクス、網点を使って写真の主役を描き直し、画像と一体になったビットマップのタイトルを添えます。",
     "look": "写真でいちばん目立つ主役を、文字、記号、ドット、網点、低解像度のラスターの升目で組み上げます。暗い部分は文字が密に、明るい部分はまばらで余白が多く、遠目にはすっきり力強い形、近づくとすべて文字と点だとわかります。目を引くビットマップやドットマトリクスの実験的なタイトルが絵と交差し、ずれ、重なり、脇には小さな番号や注記がわずかに入るだけです。色は黒白グレーを基調に、写真から一〜三色をタイトルや網点の層に差し、スキャンや圧縮のような軽いデジタルの質感を残します。主役は小さく、余白は大きくとります。",
     "traits": [
-      "文字でできた像",
-      "ディザ網点",
-      "ビットマップ題字",
-      "モノクロと差し色",
-      "小さな主役と余白"
+      "文字で描く",
+      "網点ディザリング",
+      "実験的なビットマップタイトル",
+      "黒・白・グレーに差し色",
+      "小さな主役と大きな余白"
     ],
     "good": [
       "シルエットがはっきりし明暗差の強い主役：横顔、手を挙げた人、猫、バイク",
@@ -85,15 +119,32 @@
     ]
   },
   "ko": {
-    "name": "문자 망점 실험 포스터",
-    "tagline": "문자, 도트, 망점으로 사진 속 주인공을 다시 쌓고, 그림과 맞물린 비트맵 제목을 붙입니다.",
+    "name": "기호 실루엣 · 비트맵 래스터화 · 옛날 팩스 용지",
+    "old_name": "문자 망점 실험 포스터",
+    "open": "도트 프린터가 흰 종이 위를 달칵달칵 지나가요. 윤곽과 명암을 문자와 네모 점으로 한 칸씩 찍어 냈어요.",
+    "points": [
+      {
+        "title": "영수증처럼 찍힌 편의점",
+        "text": "'blue hour'가 왼쪽 위에 놓인 후지산 그림이에요. 밝게 빛나는 진열창은 대부분 하얗게 비워 뒀어요. 눈 덮인 산꼭대기는 드문드문한 파란 점으로, 편의점 간판 띠는 짙고 촘촘한 점으로 표현했어요. 산과 가게가 앞뒤로 또렷이 나뉘면서 밤 풍경 전체가 계산대에서 뽑혀 나온 영수증처럼 보여요.",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "백조는 멈춰 있고 물결은 일렁여요",
+        "text": "역광 속 백조가 주황빛 가로줄 몇 개 위에 떠 있는 그림이에요. 몸은 촘촘한 검은 네모 점으로, 아래쪽 반사는 가느다란 가로선과 흩어진 점으로 나눴어요. 백조는 가만히 떠 있는데, 길게 뻗은 선을 따라가면 물결은 계속 일렁이는 듯해요.",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "'픽셀 모자이크'나 '글리치 스타일'이라고 쓰면 색 덩어리로 화면이 뭉개지기 쉬워요. '타이포그래픽 하프톤'이라고 쓰고 어두운 곳에는 문자와 네모 점을 촘촘히, 밝은 곳은 비워 두세요. 마지막에 원본 사진의 색 한두 가지를 살짝 얹으면 돼요.",
+    "trick_prompt": "흰 바탕의 저해상도 포스터, 문자와 네모 점의 밀도 차이로 대상의 명암 표현, 어두운 곳은 촘촘하게 밝은 곳은 여백으로 남기기, 도트 매트릭스 큰 제목, 원본 사진의 색 한두 가지로 포인트 주기.",
+    "when": "한 가지 밝은 색이 돋보이고 주제가 알아보기 쉬운 사진에 잘 어울려요. 역광 속 백조나 해바라기가 가득 담긴 바구니를 떠올려 보세요.",
+    "tagline": "문자와 도트 매트릭스, 하프톤 망점으로 사진 속 주인공을 다시 그려 내고, 이미지와 맞물리는 비트맵 제목을 더해요.",
     "look": "사진에서 가장 알아보기 쉬운 주인공을 문자, 기호, 도트, 망점, 저해상도 래스터 칸으로 짜 맞춥니다. 어두운 곳은 문자가 빽빽하고 밝은 곳은 성기게 비어 있어, 멀리서는 깔끔하고 힘 있는 형태로, 가까이서는 모두 글자와 점으로 보입니다. 눈에 띄는 비트맵 또는 도트 매트릭스 실험 제목이 그림과 엇갈리고 어긋나고 겹치며, 옆에는 작은 번호나 주석만 조금 붙습니다. 색은 흑백과 회색이 바탕이고, 사진에서 한두 가지, 많게는 세 가지 색을 골라 제목이나 망점 층에 포인트로 쓰며, 스캔이나 압축 같은 가벼운 디지털 질감을 남깁니다. 주인공은 작고 여백은 넓습니다.",
     "traits": [
-      "문자로 만든 이미지",
-      "디더링 망점",
-      "비트맵 실험 제목",
-      "흑백과 포인트 색",
-      "작은 주인공과 여백"
+      "문자로 그린 이미지",
+      "망점 디더링",
+      "실험적인 비트맵 제목",
+      "흑백과 회색에 한 가지 포인트 컬러",
+      "작은 대상과 넉넉한 여백"
     ],
     "good": [
       "실루엣이 뚜렷하고 명암 대비가 강한 주인공: 옆얼굴, 손을 든 사람, 고양이, 오토바이",
@@ -107,15 +158,32 @@
     ]
   },
   "ar": {
-    "name": "ملصق تجريبي بالحروف والنقاط",
-    "tagline": "يعيد بناء بطل صورتك من حروف ومصفوفة نقطية وتنقيط نصفي، مع عنوان نقطي متشابك معه.",
+    "name": "صورة ظلية بالرموز · تحويل إلى رسم نقطي · ورق فاكس قديم",
+    "old_name": "ملصق تجريبي بالحروف والنقاط",
+    "open": "تتحرك طابعة الإبر فوق الورق الأبيض بنقرات متتابعة. تتشكّل الخطوط والظلال من حروف ونقاط مربعة تُطبع واحدةً تلو الأخرى.",
+    "points": [
+      {
+        "title": "متجر صغير مطبوع على إيصال حراري",
+        "text": "تظهر عبارة «blue hour» في أعلى اليسار، وفي صورة جبل فوجي تبقى معظم نوافذ المتجر المضيئة بيضاء. قمة الجبل الثلجية مرسومة بنقاط زرقاء متباعدة، وشريط لافتة المتجر بنقاط زرقاء داكنة متقاربة. يوضح ذلك المسافة بين الجبل والمتجر، فتبدو لقطة الليل كلها كإيصال خرج للتو من آلة تسجيل النقد.",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "البجعة ساكنة والماء لا يزال يتموّج",
+        "text": "تطفو بجعة مضاءة من الخلف فوق بضعة خطوط أفقية برتقالية مائلة إلى الأصفر. جسمها مكوّن من نقاط سوداء مربعة متراصّة، وانعكاسها على الماء تحتها مرسوم بخطوط رفيعة ونقاط متناثرة. تبدو البجعة ثابتة في مكانها، لكن امتداد الخطوط يوحي بأن سطح الماء ما زال يتموّج.",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "لا تكتب «فسيفساء بكسلية» أو «أسلوب التشويش»، فقد تمتلئ الصورة بكتل لونية مطموسة. استخدم «نقاط هافتون من الحروف والنقاط المربعة»: رتّب الحروف والنقاط المربعة بكثافة في المناطق الداكنة، واترك المناطق المضيئة بيضاء. ثم أضف لمسة من لون أو لونين من الصورة الأصلية.",
+    "trick_prompt": "ملصق منخفض الدقة على خلفية بيضاء، تتكوّن فيه درجات الضوء والظل في العنصر المرسوم من حروف ونقاط مربعة متفاوتة الكثافة؛ كثيفة في المناطق الداكنة، مع مساحات بيضاء في المناطق المضيئة، وعنوان كبير بأسلوب نقطي، ولمسات من لون أو لونين من الصورة الأصلية.",
+    "when": "تناسب هذه الطريقة صورةً يسهل التعرّف على موضوعها وفيها لمسة لون ساطع، مثل بجعة مضاءة من الخلف أو سلة ممتلئة بعباد الشمس.",
+    "tagline": "يعيد تشكيل العنصر الرئيسي في الصورة بالحروف ومصفوفة النقاط ونقاط الهافتون، مع عنوان نقطي يندمج مع الصورة.",
     "look": "يُركَّب أوضح عنصر في الصورة من حروف ورموز ومصفوفة نقطية ونقاط طباعة نصفية وخلايا شبكية منخفضة الدقة: الحروف كثيفة في الظلال ومتفرقة في المناطق المضيئة مع مساحات بيضاء، فترى من بعيد شكلاً واحداً نظيفاً وقوياً، ومن قريب تكتشف أنه كله حروف ونقاط. يتداخل عنوان تجريبي بارز بخط نقطي أو بكسلي مع الصورة وينزاح عنها ويتراكب فوقها، ولا يرافقه إلا أرقام أو ملاحظات صغيرة قليلة. الأساس أسود وأبيض ورمادي، مع لون إلى ثلاثة ألوان من الصورة على العنوان أو على طبقة النقاط، وملمس رقمي خفيف كالمسح الضوئي أو الضغط. العنصر صغير والفراغ واسع.",
     "traits": [
-      "صورة من الحروف",
-      "تنقيط نصفي",
+      "تشكيل الصورة بالحروف",
+      "تنقيط هافتون مع توزيع عشوائي للنقاط",
       "عنوان نقطي تجريبي",
-      "أحادي مع لمسات لونية",
-      "عنصر صغير وفراغ واسع"
+      "أسود وأبيض ورمادي مع لون بارز",
+      "عنصر صغير ومساحة بيضاء واسعة"
     ],
     "good": [
       "عناصر ذات ظل جريء وتباين قوي: وجه جانبي، شخص يرفع يده، قطة، دراجة نارية",
